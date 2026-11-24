@@ -1,0 +1,241 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <!-- Background Canvas -->
+    <linearGradient id="cq-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a071b"/>
+      <stop offset="50%" stop-color="#120c2e"/>
+      <stop offset="100%" stop-color="#060312"/>
+    </linearGradient>
+
+    <!-- Brand Violet to Cyan Gradient -->
+    <linearGradient id="cq-brand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="50%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+
+    <!-- Ambient Glow Filter -->
+    <filter id="cq-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Card Shadow -->
+    <filter id="cq-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Canvas Background -->
+  <rect width="800" height="500" fill="url(#cq-bg)"/>
+
+  <!-- Subtle Cyber Grid -->
+  <g stroke="#6366f1" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="44" x2="800" y2="44"/>
+    <line x1="0" y1="88" x2="800" y2="88"/>
+    <line x1="280" y1="88" x2="280" y2="500"/>
+    <line x1="560" y1="88" x2="560" y2="500"/>
+  </g>
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="200" cy="140" r="160" fill="#6366f1" fill-opacity="0.12" filter="url(#cq-glow)"/>
+  <circle cx="680" cy="380" r="140" fill="#06b6d4" fill-opacity="0.1" filter="url(#cq-glow)"/>
+
+  <!-- Top App Bar -->
+  <rect x="0" y="0" width="800" height="48" fill="#0e0826" stroke="#251b4d" stroke-width="1"/>
+  
+  <!-- Logo Mark -->
+  <rect x="24" y="12" width="24" height="24" rx="6" fill="url(#cq-brand)"/>
+  <path d="M 32 18 L 38 24 L 32 30 M 40 24 L 36 24" stroke="#ffffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  
+  <text x="56" y="28" fill="#ffffff" font-family="'Inter', sans-serif" font-size="13" font-weight="800" letter-spacing="-0.3">CodeQuest</text>
+  <rect x="132" y="15" width="60" height="18" rx="4" fill="#6366f1" fill-opacity="0.15" stroke="#6366f1" stroke-opacity="0.4"/>
+  <text x="162" y="27" fill="#a5b4fc" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" text-anchor="middle">v3.2 PRO</text>
+
+  <!-- Breadcrumbs & Mode -->
+  <text x="210" y="28" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">Academy / <tspan fill="#f1f5f9" font-weight="600">LeetCode Studio</tspan></text>
+
+  <!-- Gamification HUD Pills (Top-Right) -->
+  <g transform="translate(480, 12)">
+    <!-- XP Pill -->
+    <rect x="0" y="0" width="85" height="24" rx="5" fill="#1b123d" stroke="#3b2b73"/>
+    <circle cx="12" cy="12" r="5" fill="#facc15"/>
+    <text x="12" y="15" fill="#78350f" font-family="'Inter', sans-serif" font-size="8" font-weight="900" text-anchor="middle">⚡</text>
+    <text x="23" y="16" fill="#fef08a" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700">2,450 XP</text>
+
+    <!-- Streak Pill -->
+    <rect x="94" y="0" width="85" height="24" rx="5" fill="#1b123d" stroke="#3b2b73"/>
+    <text x="108" y="16" fill="#f97316" font-size="11">🔥</text>
+    <text x="124" y="16" fill="#fdba74" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700">18 Days</text>
+
+    <!-- Run Code Button -->
+    <rect x="190" y="0" width="105" height="24" rx="5" fill="#10b981"/>
+    <text x="242" y="16" fill="#ffffff" font-family="'Inter', sans-serif" font-size="10" font-weight="700" text-anchor="middle">▶ Run Tests (F5)</text>
+  </g>
+
+  <!-- Sub-Header Tabs & Quick Nav -->
+  <rect x="0" y="48" width="800" height="36" fill="#0d0722" stroke="#251b4d" stroke-width="0.8"/>
+  <g transform="translate(24, 55)">
+    <rect x="0" y="0" width="100" height="22" rx="4" fill="#6366f1" fill-opacity="0.2" stroke="#6366f1" stroke-opacity="0.5"/>
+    <text x="50" y="15" fill="#c7d2fe" font-family="'Inter', sans-serif" font-size="10" font-weight="700" text-anchor="middle">Problem Studio</text>
+
+    <rect x="108" y="0" width="115" height="22" rx="4" fill="#160e33" stroke="#2a1e54"/>
+    <text x="165" y="15" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="10" font-weight="500" text-anchor="middle">Algorithm Visualizer</text>
+
+    <rect x="231" y="0" width="95" height="22" rx="4" fill="#160e33" stroke="#2a1e54"/>
+    <text x="278" y="15" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="10" font-weight="500" text-anchor="middle">Daily Gauntlet</text>
+
+    <rect x="334" y="0" width="95" height="22" rx="4" fill="#160e33" stroke="#2a1e54"/>
+    <text x="381" y="15" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="10" font-weight="500" text-anchor="middle">Leaderboards</text>
+  </g>
+  <text x="776" y="70" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="9.5" text-anchor="end">Runtime: Judge0 Sandboxed Engine</text>
+
+  <!-- ============================================== -->
+  <!-- MAIN WORKSPACE: PROBLEM + MONACO CODE EDITOR   -->
+  <!-- ============================================== -->
+
+  <!-- LEFT PANEL: Problem Description & Testcases -->
+  <g transform="translate(24, 98)" filter="url(#cq-shadow)">
+    <rect width="280" height="375" rx="10" fill="#100a2b" stroke="#2a1e54"/>
+    
+    <!-- Problem Header -->
+    <rect width="280" height="36" rx="10" fill="#160f38"/>
+    <path d="M 0 36 L 280 36" stroke="#2a1e54"/>
+    <text x="14" y="22" fill="#818cf8" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700">#104</text>
+    <text x="48" y="22" fill="#ffffff" font-family="'Inter', sans-serif" font-size="11" font-weight="700">Max Depth of Binary Tree</text>
+    <rect x="214" y="9" width="52" height="16" rx="3" fill="#f59e0b" fill-opacity="0.15" stroke="#f59e0b" stroke-opacity="0.4"/>
+    <text x="240" y="20" fill="#fbbf24" font-family="'Inter', sans-serif" font-size="8.5" font-weight="700" text-anchor="middle">Medium</text>
+
+    <!-- Problem Text -->
+    <text x="14" y="58" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9.5">Given the root of a binary tree, return</text>
+    <text x="14" y="72" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9.5">its maximum depth from root to leaf node.</text>
+
+    <!-- Tree Visual Preview Mini Canvas -->
+    <g transform="translate(14, 88)">
+      <rect width="252" height="110" rx="6" fill="#090518" stroke="#1f153f"/>
+      
+      <!-- Tree Nodes and Links -->
+      <line x1="126" y1="20" x2="80" y2="55" stroke="#6366f1" stroke-width="1.8"/>
+      <line x1="126" y1="20" x2="172" y2="55" stroke="#6366f1" stroke-width="1.8"/>
+      <line x1="172" y1="55" x2="148" y2="90" stroke="#6366f1" stroke-width="1.8"/>
+      <line x1="172" y1="55" x2="196" y2="90" stroke="#6366f1" stroke-width="1.8"/>
+
+      <!-- Node Circles -->
+      <circle cx="126" cy="20" r="11" fill="#6366f1"/>
+      <text x="126" y="24" fill="#ffffff" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" text-anchor="middle">3</text>
+
+      <circle cx="80" cy="55" r="11" fill="#4338ca"/>
+      <text x="80" y="59" fill="#ffffff" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" text-anchor="middle">9</text>
+
+      <circle cx="172" cy="55" r="11" fill="#4338ca"/>
+      <text x="172" y="59" fill="#ffffff" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" text-anchor="middle">20</text>
+
+      <circle cx="148" cy="90" r="9" fill="#312e81"/>
+      <text x="148" y="93" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">15</text>
+
+      <circle cx="196" cy="90" r="9" fill="#312e81"/>
+      <text x="196" y="93" fill="#cbd5e1" font-family="'JetBrains Mono', monospace" font-size="8" font-weight="700" text-anchor="middle">7</text>
+    </g>
+
+    <!-- Testcase Tabs -->
+    <g transform="translate(14, 210)">
+      <rect width="252" height="70" rx="6" fill="#090518" stroke="#1f153f"/>
+      <rect x="0" y="0" width="70" height="20" rx="4" fill="#1e1540"/>
+      <text x="35" y="13" fill="#a5b4fc" font-family="'Inter', sans-serif" font-size="8.5" font-weight="600" text-anchor="middle">Case 1 ✓</text>
+      <text x="10" y="34" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="8.5">Input: root = [3,9,20,null,null,15,7]</text>
+      <text x="10" y="48" fill="#10b981" font-family="'JetBrains Mono', monospace" font-size="8.5">Expected Output: 3</text>
+      <text x="10" y="62" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="8.5">Status: Accepted (0 ms, Beats 100%)</text>
+    </g>
+
+    <!-- Algorithm Complexity Badge -->
+    <g transform="translate(14, 292)">
+      <rect width="252" height="70" rx="6" fill="#140d33" stroke="#251a4f"/>
+      <text x="12" y="18" fill="#f8fafc" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700">Algorithm Complexity Specs</text>
+      <text x="12" y="36" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="9">• Time Complexity: <tspan fill="#38bdf8">O(N)</tspan> Single Traversal</text>
+      <text x="12" y="52" fill="#94a3b8" font-family="'JetBrains Mono', monospace" font-size="9">• Space Complexity: <tspan fill="#38bdf8">O(H)</tspan> Call Stack</text>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL: Monaco Code Editor with Live Syntax -->
+  <g transform="translate(318, 98)" filter="url(#cq-shadow)">
+    <rect width="458" height="375" rx="10" fill="#090618" stroke="#2a1e54"/>
+    
+    <!-- Editor Header Bar -->
+    <rect width="458" height="34" rx="10" fill="#110a2b"/>
+    <path d="M 0 34 L 458 34" stroke="#2a1e54"/>
+
+    <!-- Language Selector Pill -->
+    <rect x="12" y="8" width="80" height="18" rx="4" fill="#1e1540" stroke="#3b2b73"/>
+    <text x="52" y="20" fill="#60a5fa" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" text-anchor="middle">Java 21 ▼</text>
+
+    <text x="105" y="21" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="9">Solution.java</text>
+
+    <!-- Editor Status (Right) -->
+    <text x="444" y="21" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" text-anchor="end">● All Testcases Passed</text>
+
+    <!-- Line Numbers & Code Block -->
+    <g transform="translate(12, 48)">
+      <!-- Line Numbers -->
+      <text x="10" y="16" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">1</text>
+      <text x="10" y="32" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">2</text>
+      <text x="10" y="48" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">3</text>
+      <text x="10" y="64" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">4</text>
+      <text x="10" y="80" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">5</text>
+      <text x="10" y="96" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">6</text>
+      <text x="10" y="112" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">7</text>
+      <text x="10" y="128" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">8</text>
+      <text x="10" y="144" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">9</text>
+      <text x="10" y="160" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">10</text>
+      <text x="10" y="176" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">11</text>
+      <text x="10" y="192" fill="#3b2b73" font-family="'JetBrains Mono', monospace" font-size="9.5">12</text>
+
+      <!-- Code Syntax Highlighted -->
+      <g transform="translate(28, 0)">
+        <text x="0" y="16" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600">class <tspan fill="#38bdf8">Solution</tspan> {</text>
+        
+        <text x="14" y="32" fill="#818cf8" font-family="'JetBrains Mono', monospace" font-size="9.5">public int <tspan fill="#facc15">maxDepth</tspan>(<tspan fill="#38bdf8">TreeNode</tspan> root) {</text>
+        
+        <text x="28" y="48" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="9.5">if <tspan fill="#f8fafc">(root == </tspan><tspan fill="#f43f5e">null</tspan><tspan fill="#f8fafc">) {</tspan></text>
+        
+        <text x="42" y="64" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="9.5">return <tspan fill="#fb923c">0</tspan>;</text>
+        
+        <text x="28" y="80" fill="#f8fafc" font-family="'JetBrains Mono', monospace" font-size="9.5">}</text>
+
+        <text x="28" y="104" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="9.5">// Recurse on left and right subtrees</text>
+        
+        <text x="28" y="120" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="9.5">int <tspan fill="#f8fafc">leftDepth = maxDepth(root.left);</tspan></text>
+        
+        <text x="28" y="136" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="9.5">int <tspan fill="#f8fafc">rightDepth = maxDepth(root.right);</tspan></text>
+
+        <text x="28" y="160" fill="#c084fc" font-family="'JetBrains Mono', monospace" font-size="9.5">return <tspan fill="#38bdf8">Math</tspan>.<tspan fill="#facc15">max</tspan>(leftDepth, rightDepth) + <tspan fill="#fb923c">1</tspan>;</text>
+
+        <text x="14" y="176" fill="#f8fafc" font-family="'JetBrains Mono', monospace" font-size="9.5">}</text>
+        <text x="0" y="192" fill="#f8fafc" font-family="'JetBrains Mono', monospace" font-size="9.5">}</text>
+      </g>
+    </g>
+
+    <!-- Bottom Execution Result Box -->
+    <g transform="translate(12, 258)">
+      <rect width="434" height="104" rx="6" fill="#0d0920" stroke="#10b981" stroke-width="1.2"/>
+      <rect width="434" height="24" rx="6" fill="#064e3b" fill-opacity="0.5"/>
+      <circle cx="14" cy="12" r="3.5" fill="#34d399"/>
+      <text x="24" y="16" fill="#34d399" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700">SUBMISSION ACCEPTED</text>
+      <text x="420" y="16" fill="#a7f3d0" font-family="'JetBrains Mono', monospace" font-size="8.5" text-anchor="end">+100 XP · +25 Coins</text>
+
+      <text x="14" y="42" fill="#f8fafc" font-family="'JetBrains Mono', monospace" font-size="9">Runtime: <tspan fill="#34d399" font-weight="bold">0 ms</tspan> (Faster than 100.00% of Java online submissions)</text>
+      <text x="14" y="58" fill="#f8fafc" font-family="'JetBrains Mono', monospace" font-size="9">Memory Usage: <tspan fill="#38bdf8" font-weight="bold">42.1 MB</tspan> (Less than 89.4% of Java submissions)</text>
+
+      <!-- Progress bar -->
+      <rect x="14" y="70" width="406" height="4" rx="2" fill="#1f2937"/>
+      <rect x="14" y="70" width="406" height="4" rx="2" fill="#10b981"/>
+
+      <text x="14" y="90" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8.5">Next Challenge: 236. Lowest Common Ancestor of a Binary Tree →</text>
+    </g>
+  </g>
+
+  <!-- Bottom Global Status -->
+  <rect x="0" y="478" width="800" height="22" fill="#090518" stroke="#1f153f" stroke-width="0.8"/>
+  <circle cx="16" cy="489" r="3" fill="#10b981"/>
+  <text x="24" y="492" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8.5">Connected to CodeQuest Sandboxed Runner · Spring Boot 3.3.5 &amp; Redis Cache Active</text>
+  <text x="784" y="492" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="8.5" text-anchor="end">LeetCode Verified</text>
+</svg>

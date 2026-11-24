@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="100%" height="100%">
+  <defs>
+    <!-- Background Canvas -->
+    <linearGradient id="aw-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041421"/>
+      <stop offset="50%" stop-color="#072238"/>
+      <stop offset="100%" stop-color="#020b12"/>
+    </linearGradient>
+
+    <!-- Emerald / Teal Brand Gradient -->
+    <linearGradient id="aw-brand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+
+    <!-- AQI Dial Gradient -->
+    <linearGradient id="aqi-dial" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+
+    <!-- Ambient Glow Filter -->
+    <filter id="aw-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+
+    <!-- Card Shadow -->
+    <filter id="aw-shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Climate Canvas -->
+  <rect width="800" height="500" fill="url(#aw-bg)"/>
+
+  <!-- Subtle Geospatial Grid -->
+  <g stroke="#06b6d4" stroke-opacity="0.08" stroke-width="1">
+    <line x1="0" y1="48" x2="800" y2="48"/>
+    <line x1="0" y1="88" x2="800" y2="88"/>
+    <line x1="280" y1="88" x2="280" y2="500"/>
+    <line x1="560" y1="88" x2="560" y2="500"/>
+  </g>
+
+  <!-- Ambient Light Orbs -->
+  <circle cx="160" cy="180" r="160" fill="#10b981" fill-opacity="0.12" filter="url(#aw-glow)"/>
+  <circle cx="680" cy="340" r="160" fill="#06b6d4" fill-opacity="0.1" filter="url(#aw-glow)"/>
+
+  <!-- Top App Bar -->
+  <rect x="0" y="0" width="800" height="48" fill="#051929" stroke="#0e3757" stroke-width="1"/>
+  
+  <!-- Logo Mark -->
+  <rect x="24" y="12" width="24" height="24" rx="6" fill="url(#aw-brand)"/>
+  <path d="M 36 16 C 30 16 28 20 28 24 C 28 28 32 30 36 30 C 40 30 44 26 44 22 C 44 18 40 16 36 16 Z" fill="#ffffff" fill-opacity="0.9"/>
+  <circle cx="36" cy="23" r="3" fill="#041421"/>
+
+  <text x="56" y="28" fill="#ffffff" font-family="'Inter', sans-serif" font-size="13" font-weight="800" letter-spacing="-0.3">AirWise AI</text>
+  <rect x="136" y="15" width="70" height="18" rx="4" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-opacity="0.4"/>
+  <text x="171" y="27" fill="#6ee7b7" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="700" text-anchor="middle">LIVE AQI 42</text>
+
+  <!-- Breadcrumbs & Metropolitan Zone -->
+  <circle cx="225" cy="24" r="3" fill="#34d399"/>
+  <text x="234" y="28" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="11">Urban Analytics / <tspan fill="#f1f5f9" font-weight="600">Metro Air Quality Grid</tspan></text>
+
+  <!-- Status Badges (Top-Right) -->
+  <g transform="translate(560, 12)">
+    <rect x="0" y="0" width="105" height="24" rx="5" fill="#0a2b42" stroke="#134e78"/>
+    <text x="12" y="16" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="600">Sensor Sync: OK</text>
+
+    <!-- Health Advisory Pill -->
+    <rect x="115" y="0" width="100" height="24" rx="5" fill="#10b981"/>
+    <text x="165" y="16" fill="#ffffff" font-family="'Inter', sans-serif" font-size="10" font-weight="700" text-anchor="middle">Air: Satisfactory</text>
+  </g>
+
+  <!-- Sub-Header Filter Bar -->
+  <rect x="0" y="48" width="800" height="36" fill="#041624" stroke="#0e3757" stroke-width="0.8"/>
+  <g transform="translate(24, 55)">
+    <rect x="0" y="0" width="85" height="22" rx="4" fill="#10b981" fill-opacity="0.2" stroke="#10b981" stroke-opacity="0.5"/>
+    <text x="42" y="15" fill="#a7f3d0" font-family="'Inter', sans-serif" font-size="10" font-weight="700" text-anchor="middle">Live Map</text>
+
+    <rect x="93" y="0" width="105" height="22" rx="4" fill="#082238" stroke="#124066"/>
+    <text x="145" y="15" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="10" font-weight="500" text-anchor="middle">Health Advisories</text>
+
+    <rect x="206" y="0" width="115" height="22" rx="4" fill="#082238" stroke="#124066"/>
+    <text x="263" y="15" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="10" font-weight="500" text-anchor="middle">Smart Route Planner</text>
+
+    <rect x="329" y="0" width="105" height="22" rx="4" fill="#082238" stroke="#124066"/>
+    <text x="381" y="15" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="10" font-weight="500" text-anchor="middle">Historical Trends</text>
+  </g>
+  <text x="776" y="70" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="9.5" text-anchor="end">Render Cloud Deployed · Spring Boot 3.3.4</text>
+
+  <!-- ============================================== -->
+  <!-- MAIN WORKSPACE: AQI DIAL + MAP + ADVISORY      -->
+  <!-- ============================================== -->
+
+  <!-- LEFT PANEL: Real-Time AQI Circular Gauge & Pollutant Matrix -->
+  <g transform="translate(24, 98)" filter="url(#aw-shadow)">
+    <rect width="280" height="375" rx="10" fill="#061c2d" stroke="#124066"/>
+    
+    <!-- Header -->
+    <rect width="280" height="36" rx="10" fill="#0a2a44"/>
+    <path d="M 0 36 L 280 36" stroke="#124066"/>
+    <circle cx="14" cy="18" r="3.5" fill="#34d399"/>
+    <text x="24" y="22" fill="#ffffff" font-family="'Inter', sans-serif" font-size="11" font-weight="700">Real-Time Air Quality Index</text>
+    <text x="266" y="22" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="end">LIVE</text>
+
+    <!-- Circular Gauge Graphic -->
+    <g transform="translate(140, 115)">
+      <!-- Outer Track Arc -->
+      <circle cx="0" cy="0" r="60" fill="none" stroke="#082942" stroke-width="12"/>
+      <!-- Colored Gauge Arc (Value 42) -->
+      <circle cx="0" cy="0" r="60" fill="none" stroke="url(#aqi-dial)" stroke-width="12" stroke-dasharray="280 380" stroke-linecap="round" transform="rotate(-90)"/>
+      
+      <!-- Center Text -->
+      <text x="0" y="-8" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9" text-anchor="middle" font-weight="600">US AQI</text>
+      <text x="0" y="20" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="30" font-weight="900" text-anchor="middle">42</text>
+      <text x="0" y="36" fill="#a7f3d0" font-family="'Inter', sans-serif" font-size="9.5" font-weight="700" text-anchor="middle">GOOD</text>
+    </g>
+
+    <!-- Pollutant Breakdown Grid -->
+    <g transform="translate(14, 195)">
+      <!-- PM2.5 -->
+      <rect x="0" y="0" width="122" height="48" rx="6" fill="#041624" stroke="#0f3b5c"/>
+      <text x="10" y="16" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9">PM2.5 Fine Dust</text>
+      <text x="10" y="36" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">11.2 <tspan fill="#64748b" font-size="9">µg/m³</tspan></text>
+
+      <!-- PM10 -->
+      <rect x="130" y="0" width="122" height="48" rx="6" fill="#041624" stroke="#0f3b5c"/>
+      <text x="140" y="16" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9">PM10 Coarse</text>
+      <text x="140" y="36" fill="#34d399" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">24.5 <tspan fill="#64748b" font-size="9">µg/m³</tspan></text>
+
+      <!-- NO2 -->
+      <rect x="0" y="54" width="122" height="48" rx="6" fill="#041624" stroke="#0f3b5c"/>
+      <text x="10" y="70" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9">NO2 Dioxide</text>
+      <text x="10" y="90" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">18.0 <tspan fill="#64748b" font-size="9">ppb</tspan></text>
+
+      <!-- O3 -->
+      <rect x="130" y="54" width="122" height="48" rx="6" fill="#041624" stroke="#0f3b5c"/>
+      <text x="140" y="70" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9">O3 Ground Ozone</text>
+      <text x="140" y="90" fill="#67e8f9" font-family="'JetBrains Mono', monospace" font-size="13" font-weight="700">31.4 <tspan fill="#64748b" font-size="9">ppb</tspan></text>
+    </g>
+
+    <!-- 24-Hour Forecast Trend -->
+    <g transform="translate(14, 305)">
+      <rect width="252" height="55" rx="6" fill="#041624" stroke="#0f3b5c"/>
+      <text x="10" y="16" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="9">24-Hour Predictive Forecast (ML Model)</text>
+      
+      <!-- Sparkline curve -->
+      <path d="M 12 40 Q 60 28 100 35 T 180 32 T 240 26" fill="none" stroke="#10b981" stroke-width="2"/>
+      <circle cx="12" cy="40" r="3" fill="#10b981"/>
+      <circle cx="240" cy="26" r="3" fill="#06b6d4"/>
+      <text x="240" y="44" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="8" text-anchor="end">AQI 35 (Evening)</text>
+    </g>
+  </g>
+
+  <!-- RIGHT PANEL: Geospatial Heatmap & Personalized Health Advisory -->
+  <g transform="translate(318, 98)" filter="url(#aw-shadow)">
+    <!-- Main Map Container -->
+    <rect width="458" height="235" rx="10" fill="#051726" stroke="#124066"/>
+    
+    <!-- Map Top Bar -->
+    <rect width="458" height="34" rx="10" fill="#09253d"/>
+    <path d="M 0 34 L 458 34" stroke="#124066"/>
+    <text x="14" y="21" fill="#ffffff" font-family="'Inter', sans-serif" font-size="11" font-weight="700">Metropolitan Air Dispersion Heatmap</text>
+    <text x="444" y="21" fill="#38bdf8" font-family="'JetBrains Mono', monospace" font-size="9" text-anchor="end">Spatial Resolution: 100m</text>
+
+    <!-- Geospatial Map View Layer -->
+    <g transform="translate(14, 46)">
+      <!-- Map Roads / Grid Lines -->
+      <path d="M 0 80 Q 120 40 240 90 T 430 70" fill="none" stroke="#0f3c5f" stroke-width="3"/>
+      <path d="M 80 0 Q 140 100 200 170" fill="none" stroke="#0f3c5f" stroke-width="2"/>
+      <path d="M 300 0 Q 280 80 340 170" fill="none" stroke="#0f3c5f" stroke-width="2.5"/>
+
+      <!-- Heatmap Zones -->
+      <!-- Zone 1: Downtown (Moderate Amber) -->
+      <circle cx="140" cy="75" r="42" fill="#f59e0b" fill-opacity="0.25" filter="url(#aw-glow)"/>
+      <circle cx="140" cy="75" r="7" fill="#f59e0b"/>
+      <text x="140" y="96" fill="#fde68a" font-family="'Inter', sans-serif" font-size="8" font-weight="700" text-anchor="middle">Downtown (AQI 68)</text>
+
+      <!-- Zone 2: Green Park (Clean Emerald) -->
+      <circle cx="320" cy="55" r="50" fill="#10b981" fill-opacity="0.3" filter="url(#aw-glow)"/>
+      <circle cx="320" cy="55" r="7" fill="#10b981"/>
+      <text x="320" y="76" fill="#a7f3d0" font-family="'Inter', sans-serif" font-size="8" font-weight="700" text-anchor="middle">Botanical Park (AQI 22)</text>
+
+      <!-- Zone 3: University District (Good Emerald) -->
+      <circle cx="230" cy="130" r="38" fill="#10b981" fill-opacity="0.25" filter="url(#aw-glow)"/>
+      <circle cx="230" cy="130" r="6" fill="#10b981"/>
+      <text x="230" y="148" fill="#a7f3d0" font-family="'Inter', sans-serif" font-size="8" font-weight="600" text-anchor="middle">University (AQI 36)</text>
+    </g>
+
+    <!-- Map Legend -->
+    <g transform="translate(24, 205)">
+      <rect x="0" y="0" width="10" height="10" rx="2" fill="#10b981"/>
+      <text x="14" y="9" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8.5">Good (0-50)</text>
+
+      <rect x="80" y="0" width="10" height="10" rx="2" fill="#f59e0b"/>
+      <text x="94" y="9" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8.5">Moderate (51-100)</text>
+
+      <rect x="175" y="0" width="10" height="10" rx="2" fill="#ef4444"/>
+      <text x="189" y="9" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8.5">Unhealthy (101+)</text>
+    </g>
+
+    <!-- LOWER SECTION: Personalized Health Advisories -->
+    <g transform="translate(0, 245)">
+      <rect width="458" height="130" rx="10" fill="#061c2d" stroke="#124066"/>
+      
+      <!-- Sub-panel Header -->
+      <rect width="458" height="28" rx="10" fill="#0a2a44"/>
+      <path d="M 0 28 L 458 28" stroke="#124066"/>
+      <text x="14" y="18" fill="#ffffff" font-family="'Inter', sans-serif" font-size="10" font-weight="700">AI Personalized Health Guidance &amp; Urban Cohorts</text>
+
+      <g transform="translate(14, 38)">
+        <!-- Cohort 1: General Population -->
+        <rect x="0" y="0" width="138" height="78" rx="6" fill="#041624" stroke="#0f3b5c"/>
+        <text x="8" y="16" fill="#34d399" font-family="'Inter', sans-serif" font-size="9" font-weight="700">🏃 Athletes &amp; Runners</text>
+        <text x="8" y="32" fill="#e2e8f0" font-family="'Inter', sans-serif" font-size="8">Ideal outdoor cardio</text>
+        <text x="8" y="44" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8">conditions. Low lung</text>
+        <text x="8" y="56" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8">irritation risk.</text>
+        <rect x="8" y="64" width="55" height="10" rx="2" fill="#064e3b"/>
+        <text x="35" y="72" fill="#6ee7b7" font-family="'Inter', sans-serif" font-size="7" font-weight="700" text-anchor="middle">SAFE 100%</text>
+
+        <!-- Cohort 2: Sensitive Groups -->
+        <rect x="146" y="0" width="138" height="78" rx="6" fill="#041624" stroke="#0f3b5c"/>
+        <text x="154" y="16" fill="#38bdf8" font-family="'Inter', sans-serif" font-size="9" font-weight="700">🫁 Asthma &amp; Respiratory</text>
+        <text x="154" y="32" fill="#e2e8f0" font-family="'Inter', sans-serif" font-size="8">Normal activities</text>
+        <text x="154" y="44" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8">permitted. Keep rescue</text>
+        <text x="154" y="56" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8">inhaler accessible.</text>
+        <rect x="154" y="64" width="60" height="10" rx="2" fill="#075985"/>
+        <text x="184" y="72" fill="#7dd3fc" font-family="'Inter', sans-serif" font-size="7" font-weight="700" text-anchor="middle">LOW RISK</text>
+
+        <!-- Cohort 3: Elderly & Children -->
+        <rect x="292" y="0" width="138" height="78" rx="6" fill="#041624" stroke="#0f3b5c"/>
+        <text x="300" y="16" fill="#fbbf24" font-family="'Inter', sans-serif" font-size="9" font-weight="700">👶 Seniors &amp; Infants</text>
+        <text x="300" y="32" fill="#e2e8f0" font-family="'Inter', sans-serif" font-size="8">Good window for park</text>
+        <text x="300" y="44" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8">walks and outdoor play.</text>
+        <text x="300" y="56" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8">Ventilation advised.</text>
+        <rect x="300" y="64" width="65" height="10" rx="2" fill="#78350f"/>
+        <text x="332" y="72" fill="#fde68a" font-family="'Inter', sans-serif" font-size="7" font-weight="700" text-anchor="middle">RECOMMENDED</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Bottom Global Status -->
+  <rect x="0" y="478" width="800" height="22" fill="#030e17" stroke="#0a2a44" stroke-width="0.8"/>
+  <circle cx="16" cy="489" r="3" fill="#10b981"/>
+  <text x="24" y="492" fill="#94a3b8" font-family="'Inter', sans-serif" font-size="8.5">Connected to AirWise Ingestion Pipeline · Spring Boot 3.3.4 &amp; PostgreSQL Geospatial DB Active</text>
+  <text x="784" y="492" fill="#64748b" font-family="'JetBrains Mono', monospace" font-size="8.5" text-anchor="end">EPA &amp; WHO Standards</text>
+</svg>

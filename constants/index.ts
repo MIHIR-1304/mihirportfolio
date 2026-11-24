@@ -262,10 +262,10 @@ export const PROJECT_CATEGORIES = [
     badgeColor: "border-purple-500/50 text-purple-300 bg-purple-500/10",
     iconName: "layer",
     previews: [
+      "/projects/codequest.svg",
+      "/projects/airwise.svg",
       "/projects/maison-vendome.svg",
       "/projects/taskflow.svg",
-      "/projects/examsphere.svg",
-      "/projects/project-2.jpg",
     ],
     subcategories: [],
   },
@@ -278,13 +278,15 @@ export const PROJECT_CATEGORIES = [
     badgeColor: "border-cyan-500/50 text-cyan-300 bg-cyan-500/10",
     iconName: "code",
     previews: [
+      "/projects/codequest.svg",
+      "/projects/airwise.svg",
       "/projects/maison-vendome.svg",
       "/projects/taskflow.svg",
-      "/projects/examsphere.svg",
-      "/projects/project-2.jpg",
     ],
     subcategories: [
-      { id: "all-core", label: "All CV Highlights" },
+      { id: "all-core", label: "All Highlights" },
+      { id: "edtech-gamification", label: "🎮 Gamified CS Platform" },
+      { id: "climate-ai", label: "🌱 Climate-Tech & AI" },
       { id: "microservices", label: "🚀 Microservices & Distributed" },
       { id: "multi-tier", label: "📋 Multi-Tier Full-Stack" },
       { id: "backend-arch", label: "⚙️ Scalable Backend Architecture" },
@@ -466,8 +468,48 @@ export const PROJECT_CATEGORIES = [
 
 export const PROJECTS = [
   // ==========================================
-  // FLAGSHIP CV PROJECTS (Mihir Mahato CV)
+  // FLAGSHIP CV PROJECTS (Mihir Mahato)
   // ==========================================
+  {
+    title: "CodeQuest – Gamified Coding Education Platform",
+    shortDescription:
+      "Production-ready gamified CS education platform with sandboxed execution, Monaco Editor, algorithm visualizers, and XP progression.",
+    description:
+      "Engineered an interactive, gamified computer science and programming education platform combining structured multi-language learning tracks, LeetCode-style sandboxed code execution powered by Monaco Editor, step-by-step interactive algorithm visualizers (Sorting, Trees, Graphs, DP), and server-validated gamification (XP, coin rewards, daily streak counters, and global leaderboards). Built with a Next.js 14 frontend, Java 21 / Spring Boot 3.3.5 modular monolith backend, PostgreSQL 16 with Flyway migrations, Redis 7 session caching, and Docker containerization.",
+    image: "/projects/codequest.svg",
+    liveLink: "https://code-quest-smoky-two.vercel.app",
+    github: "https://github.com/MIHIR-1304/CodeQuest",
+    link: "https://code-quest-smoky-two.vercel.app",
+    category: "Core Engineering",
+    subcategory: "Gamified CS Platform",
+    tags: ["Next.js 14", "TypeScript", "Java 21", "Spring Boot 3.3", "Monaco Editor", "PostgreSQL 16", "Redis 7", "Docker", "Gamification"],
+    highlights: [
+      "Architected a full-stack gamified CS platform with Next.js 14, TypeScript, and Spring Boot 3.3.5 modular monolith.",
+      "Integrated Monaco Editor with multi-language syntax highlighting, testcase validation, and sandboxed code execution.",
+      "Built interactive step-by-step algorithm visualizers (Trees, Graphs, Sorting, Dynamic Programming) and logic puzzles.",
+      "Engineered server-validated gamification managing XP, coin rewards, streak counters, and live global leaderboards.",
+    ],
+  },
+  {
+    title: "AirWise AI – Urban Air Quality Intelligence Platform",
+    shortDescription:
+      "Climate-tech urban air intelligence platform featuring real-time AQI tracking, personalized health risk advisories, pollution heatmaps & ML forecasting.",
+    description:
+      "Architected and deployed an enterprise-grade climate-tech urban air quality intelligence platform designed to empower citizens, vulnerable groups (asthma, seniors, children), and urban athletes to make health-first daily decisions. Integrates live multi-pollutant feeds (PM2.5, PM10, NO2, O3, CO) with geospatial mapping, automated health-risk severity scoring, and AI-driven personalized route recommendations. Built with a decoupled React 18 + TypeScript frontend, Spring Boot 3.3.4 microservices backend, PostgreSQL with time-series indexing, Docker Compose multi-container setup, and deployed on Render cloud infrastructure.",
+    image: "/projects/airwise.svg",
+    liveLink: "https://airwise-frontend-sd7o.onrender.com",
+    github: "https://github.com/MIHIR-1304/AirWise-AI-Urban-Air-Quality-Assistant",
+    link: "https://airwise-frontend-sd7o.onrender.com",
+    category: "Core Engineering",
+    subcategory: "Climate-Tech & AI",
+    tags: ["React 18", "TypeScript", "Java 21", "Spring Boot 3.3", "PostgreSQL", "Tailwind CSS", "Docker Compose", "Geospatial AI", "REST APIs"],
+    highlights: [
+      "Engineered real-time urban air quality monitoring integrating live PM2.5, PM10, and AQI pollutant data streams.",
+      "Developed rule-based and ML health advisory engine providing customized vulnerability recommendations for sensitive cohorts.",
+      "Built interactive geospatial pollution heatmaps and eco-friendly urban route guidance with Leaflet and Tailwind CSS.",
+      "Containerized Spring Boot microservices, React SPA, and PostgreSQL with Docker Compose and production Render deployment.",
+    ],
+  },
   {
     title: "Microservices E-Commerce Platform",
     shortDescription:

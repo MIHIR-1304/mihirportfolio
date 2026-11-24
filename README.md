@@ -17,7 +17,19 @@ Welcome to the official repository for **Mihir Mahato's** personal software engi
 
 ## 🌟 Flagship Software Engineering Projects
 
-### 1. 🛍️ [Microservices E-Commerce Platform](https://maison-vendome-ecommerce.vercel.app)
+### 1. 🎮 [CodeQuest — Gamified Coding Education Platform](https://code-quest-smoky-two.vercel.app)
+- **Stack**: Next.js 14, TypeScript, Java 21, Spring Boot 3.3.5, Monaco Editor, PostgreSQL 16, Redis 7, Docker
+- **Architecture**: Interactive computer science education platform featuring sandboxed in-browser code execution, algorithm visualizers, problem studios, and server-validated gamification (XP, streaks, leaderboards).
+- **Live Demo**: [code-quest-smoky-two.vercel.app](https://code-quest-smoky-two.vercel.app)
+- **Repository**: [github.com/MIHIR-1304/CodeQuest](https://github.com/MIHIR-1304/CodeQuest)
+
+### 2. 🌱 [AirWise AI — Urban Air Quality Intelligence Platform](https://airwise-frontend-sd7o.onrender.com)
+- **Stack**: React 18, TypeScript, Java 21, Spring Boot 3.3.4, PostgreSQL, Docker Compose, Leaflet, Render
+- **Architecture**: Climate-tech urban air intelligence platform with real-time AQI tracking, personalized health risk advisories, geospatial pollution heatmaps, and ML-driven forecasts.
+- **Live Demo**: [airwise-frontend-sd7o.onrender.com](https://airwise-frontend-sd7o.onrender.com)
+- **Repository**: [github.com/MIHIR-1304/AirWise-AI-Urban-Air-Quality-Assistant](https://github.com/MIHIR-1304/AirWise-AI-Urban-Air-Quality-Assistant)
+
+### 3. 🛍️ [Microservices E-Commerce Platform](https://maison-vendome-ecommerce.vercel.app)
 - **Stack**: Java 17, Spring Boot 3.2, React 18, Tailwind CSS, PostgreSQL, Docker Compose
 - **Architecture**: Decoupled microservices architecture for catalog, orders, and authentication with PostgreSQL schema design, composite indexing, and container orchestration.
 - **Repository**: [github.com/MIHIR-1304/maison-vendome-ecommerce](https://github.com/MIHIR-1304/maison-vendome-ecommerce)
